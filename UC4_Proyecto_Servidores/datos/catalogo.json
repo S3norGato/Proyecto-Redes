@@ -1,0 +1,36 @@
+[
+  { "id": 1, 
+    "nombre": "1984",
+    "autor": "George Orwell",
+    "sinopsis": "En un futuro totalitario, el Gran Hermano vigila cada movimiento y pensamiento de los ciudadanos. Winston Smith, un empleado del Ministerio de la Verdad encargado de reescribir la historia, comienza a cuestionar el regimen y a buscar la libertad en secreto.", 
+    "genero": "Ciencia ficcion distopica / Ficcion Politica",
+    "paginas": 328},
+    
+  { "id": 2, 
+    "nombre": "La sombra del viento",
+    "autor": "Carlos Ruiz Zafon",
+    "sinopsis": "En la Barcelona de 1945, un joven llamado Daniel Sempere descubre un libro maldito en el Cementerio de los Libros Olvidados. Al investigar sobre el misterioso autor, se ve envuelto en una trama oscura de secretos familiares, intrigas y amores frustrados.", 
+    "genero": "Misterio / Ficcion historica / Gotico",
+    "paginas": 576},
+    
+  { "id": 3, 
+    "nombre": "Proyecto Hail Mary",
+    "autor": "Andy Weir",
+    "sinopsis": "Ryland Grace despierta de un coma en una nave espacial sin recordar quien es ni como llego alli. A medida que recupera la memoria, descubre que es el unico superviviente de una mision desesperada para salvar a la Tierra de una catastrofe solar, contando con una ayuda inesperada.", 
+    "genero": "Ciencia ficcion",
+    "paginas": 496},
+    
+  { "id": 4, 
+    "nombre": "El nombre del viento", 
+    "autor": "Patrick Rothfuss",
+    "sinopsis": "Kvothe, un personaje legendario y temido que ahora vive oculto como un simple posadero, decide relatar su verdadera historia a un cronista: desde su infancia en una compania de artistas ambulantes hasta su paso por una prestigiosa universidad de magia.", 
+    "genero": "Fantasia epica",
+    "paginas": 880},
+    
+  { "id": 5, 
+    "nombre": "Habitos atomicos",
+    "autor": "James Clear",
+    "sinopsis": "Una guia practica que explica como pequenos cambios diarios, aparentemente insignificantes, pueden acumularse para generar resultados extraordinarios a largo plazo, detallando estrategias concretas para formar buenos habitos y eliminar los malos.", 
+    "genero": "No ficcion / Desarrollo personal / Psicologia",
+    "paginas": 328}
+]

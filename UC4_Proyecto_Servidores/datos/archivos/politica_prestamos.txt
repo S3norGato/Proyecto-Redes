@@ -1,0 +1,14 @@
+Politica de Prestamos de la Biblioteca
+
+Requisitos: Presentar credencial vigente de la biblioteca e identificacion oficial.
+
+Limite y duracion: Maximo 3 libros simultaneos por un periodo de 15 dias naturales.
+
+Renovaciones: Se permite una unica renovacion por 7 dias adicionales, 
+siempre que el ejemplar no tenga reservas pendientes.
+
+Devoluciones y sanciones: La entrega fuera de plazo generara una suspension temporal 
+del servicio equivalente a los dias de retraso.
+
+Cuidado del material: En caso de dano grave o extravio, el usuario debera reponer 
+el ejemplar por uno identico o cubrir su costo actual.
